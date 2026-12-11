@@ -1,0 +1,1 @@
+/- Please paste the actual contents of Proof.lean, including the theorem statement. The supplied “Current Proof.lean” is a request for the file, not Lean code, so there is no proof to fix. -/
